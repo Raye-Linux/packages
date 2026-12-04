@@ -1,0 +1,17 @@
+Package: linux-image-6.12.119-raye
+Architecture: amd64
+Version: 6.12.119-1+raye4
+Priority: optional
+Section: kernel
+Source: linux-raye-6.12
+Maintainer: Raye Linux <contact@rayelinux.com>
+Installed-Size: 316488
+Provides: raye-kernel-image
+Filename: pool/main/l/linux-raye-6.12/linux-image-6.12.119-raye_6.12.119-1+raye4_amd64.deb
+Size: 315016084
+SHA256: 4ec8755dde14973470198a21655c2c830d3f09117c70166d78ff022c4cf183c6
+Homepage: https://www.kernel.org/
+Description: Linux kernel, version 6.12.119-raye
+ This package contains the Linux kernel, modules and corresponding other
+ files, version: 6.12.119-raye.
+
