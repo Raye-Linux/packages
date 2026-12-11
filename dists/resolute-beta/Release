@@ -1,0 +1,19 @@
+Acquire-By-Hash: yes
+Architectures: amd64
+Codename: resolute-beta
+Components: main
+Date: Fri, 11 Dec 2026 21:59:19 +0000
+Description: Raye Linux packages
+Label: Raye
+Origin: Raye
+Suite: resolute-beta
+Version: 2.0
+SHA256:
+ defa5cf5f811467759c130513df970199e7ea41d02d80b2cfd3ddb4434c344ac           258584 main/binary-amd64/Packages
+ 15ab37cbee58a51c426b261f36d99ffe633a669677835eecabc5fca85badc6ec            33890 main/binary-amd64/Packages.gz
+ a7641981be8bd5a9fea4630ddce6f5b0e7038815d7fe18b061c3dcf6a36ad992            27936 main/binary-amd64/Packages.xz
+ 964d781a1fa47750422cd99fc682b858b6a59228abfa499256fd2b14b35e06ef               84 main/binary-amd64/Release
+ b0b50a11a33671b05d69c1488d7c5d1b96019890d6192f824d81e4b69fcb7aba               85 main/source/Release
+ f2482f39a4e89e439f5546f5e581a2275e66fac08339610db767faa13a9e646d            10147 main/source/Sources
+ a22b8966f5b55229709765ee1a03e5d972fa6e05d0d086ae9d0f78f730f2a579             2537 main/source/Sources.gz
+ 04c3677bbe8a1e5e298ffb7cb15a1745df78608c02aca1030def348c307388c7             2484 main/source/Sources.xz
