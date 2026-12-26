@@ -1,0 +1,29 @@
+-----BEGIN PGP SIGNED MESSAGE-----
+Hash: SHA512
+
+Acquire-By-Hash: yes
+Architectures: amd64
+Codename: resolute
+Components: main
+Date: Fri, 25 Dec 2026 18:41:43 +0000
+Description: Raye Linux packages
+Label: Raye
+Origin: Raye
+Suite: resolute
+Version: 3.0
+SHA256:
+ d739529cc915ad0efa060694c5c40d4d3a2025172bccbce74ee58279750d8916           447767 main/binary-amd64/Packages
+ ddf4b117ec5b8cd57e7f746867b585dd675c76725439f0648e2321f46f3e18d4            46491 main/binary-amd64/Packages.gz
+ 0f054ce4bb80942f25ee987c08907b0a345f7a70e12bf42eb608f78d88bde97c            37176 main/binary-amd64/Packages.xz
+ ad317a1e49fee3dee14214f2762e47bfdb719a507c6e023f0b77a0344e33a72a               79 main/binary-amd64/Release
+ e1ce31b66f0b4951bae9eeaca5518ac3fd4fce54ee14755929546fd54304ffff               80 main/source/Release
+ b3ec885a97a892c5bbe2d508eac9f991ebc0dc75acb0219feefccbcd3da612b5            40559 main/source/Sources
+ 23c2bcad1ac7d0c6fd18230202dd1c3faac393852877c535365768eab03afd61             6305 main/source/Sources.gz
+ 14b0577623d83f441825764161f2c3ff2a5162f8b0cc5dde9201ef0312066f44             5752 main/source/Sources.xz
+-----BEGIN PGP SIGNATURE-----
+
+iHUEARYKAB0WIQTgBRVTbROCxKuzFIWlsJpZ8F4NoAUCay647QAKCRClsJpZ8F4N
+oMhVAQCbSS+qDxe08TT6VCinam0F8bc5uil3ocaJuYK49RfN1AEA3nvkL9i+zAhh
+dE+5EEK4CcvVxEJ1uoeE974mt+DZmwU=
+=pOqS
+-----END PGP SIGNATURE-----

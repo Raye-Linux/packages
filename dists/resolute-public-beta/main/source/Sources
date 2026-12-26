@@ -1,0 +1,586 @@
+Package: calamares-settings-raye
+Format: 3.0 (native)
+Binary: calamares-settings-raye, qml6-module-org-raye-setup, raye-first-run
+Architecture: any
+Version: 3.0.2
+Maintainer: techoraye <190692880+techoraye@users.noreply.github.com>
+Standards-Version: 4.7.0
+Build-Depends: debhelper-compat (= 13), cmake, python3:any, qt6-base-dev, qt6-declarative-dev, qt6-declarative-dev-tools, libkf6solid-dev, python3-pytest <!nocheck>, python3-yaml <!nocheck>, python3-pil <!nocheck>, fdisk <!nocheck>, ntfs-3g <!nocheck>, e2fsprogs <!nocheck>
+Vcs-Git: https://github.com/Raye-Linux/installer.git
+Directory: pool/main/c/calamares-settings-raye
+Package-List:
+ calamares-settings-raye deb admin optional arch=any
+ qml6-module-org-raye-setup deb libs optional arch=any
+ raye-first-run deb admin optional arch=any
+Checksums-Sha256:
+ 621d5cffd417fe8b93d80a03fb7f8523f94d99561a4655a3d02cd127ea431343 1067 calamares-settings-raye_3.0.2.dsc
+ d9e1ab1da788b3bca8d5042a3e42e900da4cd46349082a4b0755a2cf110cfb2a 1506244 calamares-settings-raye_3.0.2.tar.xz
+
+Package: konsole
+Format: 3.0 (quilt)
+Binary: konsole, konsole-kpart
+Architecture: any
+Version: 4:25.12.3-0ubuntu1+raye7
+Maintainer: Kubuntu Developers <kubuntu-devel@lists.ubuntu.com>
+Original-Maintainer: Debian Qt/KDE Maintainers <debian-qt-kde@lists.debian.org>
+Uploaders: Aurélien COUDERC <coucouf@debian.org>
+Standards-Version: 4.7.3
+Build-Depends: cmake (>= 3.16~), debhelper-compat (= 13), dh-sequence-kf6, extra-cmake-modules (>= 6.0.0~), gettext, libicu-dev (>= 61.0~), libkf6bookmarks-dev (>= 6.0.0~), libkf6config-dev (>= 6.0.0~), libkf6configwidgets-dev (>= 6.0.0~), libkf6coreaddons-dev (>= 6.0.0~), libkf6crash-dev (>= 6.0.0~), libkf6dbusaddons-dev (>= 6.0.0~), libkf6doctools-dev (>= 6.0.0~), libkf6globalaccel-dev (>= 6.0.0~), libkf6guiaddons-dev (>= 6.0.0~), libkf6i18n-dev (>= 6.0.0~), libkf6iconthemes-dev (>= 6.0.0~), libkf6kio-dev (>= 6.0.0~), libkf6newstuff-dev (>= 6.0.0~), libkf6notifications-dev (>= 6.0.0~), libkf6notifyconfig-dev (>= 6.0.0~), libkf6parts-dev (>= 6.0.0~), libkf6pty-dev (>= 6.0.0~), libkf6service-dev (>= 6.0.0~), libkf6textwidgets-dev (>= 6.0.0~), libkf6widgetsaddons-dev (>= 6.0.0~), libkf6windowsystem-dev (>= 6.0.0~), libkf6xmlgui-dev (>= 6.0.0~), libx11-dev, qt6-5compat-dev (>= 6.5.0~), qt6-base-dev (>= 6.5.0~), qt6-multimedia-dev (>= 6.5.0~), zlib1g-dev
+Homepage: https://konsole.kde.org/
+Vcs-Browser: https://code.launchpad.net/~kubuntu-packagers/kubuntu-packaging/+git/konsole
+Vcs-Git: https://git.launchpad.net/~kubuntu-packagers/kubuntu-packaging/+git/konsole
+Directory: pool/main/k/konsole
+Package-List:
+ konsole deb kde optional arch=any
+ konsole-kpart deb kde optional arch=any
+Checksums-Sha256:
+ 96a955ad4930727ea7774dea0fff97a7f3b80b8e3de5405b201a574910c703f7 2190 konsole_25.12.3-0ubuntu1+raye7.dsc
+ c3e13be55cbe553ebd6ba5f04f9194c79a4ba15d1ed8f3d151ac7afae016f232 1865608 konsole_25.12.3.orig.tar.xz
+ f32e73974edc26b45046193f850a62fa9c6a4f3b9b53972b8a1a8afd1a36471a 25300 konsole_25.12.3-0ubuntu1+raye7.debian.tar.xz
+
+Package: plasma-desktop
+Format: 3.0 (quilt)
+Binary: plasma-desktop, plasma-desktop-data, plasma-desktop-dev, sddm-theme-breeze
+Architecture: any all
+Version: 4:6.6.7-0ubuntu0.1+raye8
+Maintainer: Kubuntu Developers <kubuntu-devel@lists.ubuntu.com>
+Original-Maintainer: Debian Qt/KDE Maintainers <debian-qt-kde@lists.debian.org>
+Uploaders: Aurélien COUDERC <coucouf@debian.org>, Patrick Franz <deltaone@debian.org>, Scarlett Moore <sgmoore@kde.org>,
+Standards-Version: 4.7.0
+Build-Depends: cmake (>= 3.16~), debhelper-compat (= 13), dh-sequence-kf6, dh-sequence-pkgkde-symbolshelper, extra-cmake-modules (>= 6.22.0~), gettext, kded6-dev (>= 6.22.0~), kscreenlocker-dev (>= 6.6.5~), kwin-dev (>= 4:6.6.7~), libaccounts-qt6-dev (>= 1.13~), libcanberra-dev, libfontconfig-dev, libfreetype-dev, libglib2.0-dev, libibus-1.0-dev (>= 1.5.0~), libicu-dev, libkf5runner-dev, libkf6attica-dev (>= 6.22.0~), libkf6auth-dev (>= 6.22.0~), libkf6baloo-dev (>= 6.22.0~), libkf6codecs-dev (>= 6.22.0~), libkf6config-dev (>= 6.22.0~), libkf6coreaddons-dev (>= 6.22.0~), libkf6crash-dev (>= 6.22.0~), libkf6dbusaddons-dev (>= 6.22.0~), libkf6doctools-dev (>= 6.22.0~), libkf6globalaccel-dev (>= 6.22.0~), libkf6guiaddons-dev (>= 6.22.0~), libkf6i18n-dev (>= 6.22.0~), libkf6iconthemes-dev (>= 6.22.0~), libkf6itemmodels-dev (>= 6.22.0~), libkf6kcmutils-dev (>= 6.22.0~), libkf6kio-dev (>= 6.22.0~), libkf6newstuff-dev (>= 6.22.0~), libkf6notifications-dev (>= 6.22.0~), libkf6notifyconfig-dev (>= 6.22.0~), libkf6package-dev (>= 6.22.0~), libkf6runner-dev (>= 6.22.0~), libkf6sonnet-dev (>= 6.22.0~), libkf6svg-dev (>= 6.22.0~), libkf6widgetsaddons-dev (>= 6.22.0~), libkf6xmlgui-dev (>= 6.22.0~), libkirigami-dev (>= 6.22.0~), libksysguard-dev (>= 4:6.6.7~), libpackagekitqt6-dev, libplasma-dev (>= 6.6.7~), libplasma5support-dev (>= 4:6.6.7~), libplasmaactivities-dev (>= 6.6.4~), libplasmaactivitiesstats-dev (>= 6.6.4~), libscim-dev, libsdl2-dev (>= 2.0.16~), libudev-dev, libwayland-dev (>= 1.22~), libx11-dev, libx11-xcb-dev, libxcb-image0-dev, libxcb-keysyms1-dev, libxcb-record0-dev, libxcb-shm0-dev, libxcb-util-dev, libxcb-xinput-dev, libxcb-xkb-dev, libxcb1-dev, libxft-dev, libxkbregistry-dev, pkgconf, plasma-workspace-dev (>= 4:6.6.7~), qt6-5compat-dev (>= 6.10.0~), qt6-base-dev (>= 6.10.0+dfsg~), qt6-base-private-dev, qt6-declarative-dev (>= 6.10.0+dfsg~), qt6-shadertools-dev (>= 6.10.0~), qt6-svg-dev (>= 6.10.0~), qt6-wayland-dev (>= 6.10.0~), wayland-protocols (>= 1.44~), xdg-user-dirs, xserver-xorg-dev, xserver-xorg-input-libinput-dev
+Homepage: https://invent.kde.org/plasma/plasma-desktop
+Vcs-Browser: https://code.launchpad.net/~kubuntu-packagers/kubuntu-packaging/+git/plasma-desktop
+Vcs-Git: https://git.launchpad.net/~kubuntu-packagers/kubuntu-packaging/+git/plasma-desktop
+Directory: pool/main/p/plasma-desktop
+Package-List:
+ plasma-desktop deb kde optional arch=any
+ plasma-desktop-data deb kde optional arch=all
+ plasma-desktop-dev deb devel optional arch=any
+ sddm-theme-breeze deb kde optional arch=any
+Checksums-Sha256:
+ a0943691c867199e70054faf929c771910e86511632c802d8c55f2b1ca408ff6 3604 plasma-desktop_6.6.7-0ubuntu0.1+raye8.dsc
+ 931d1d685fb4057f1abfed352369ccc637ddde70c5092d5ff0ce94a530b14d77 17081560 plasma-desktop_6.6.7.orig.tar.xz
+ 4e1c6932a5d58d1c47bf107f6fa95c86efe22e97edab4e2d2e92cbb533c1ae92 53000 plasma-desktop_6.6.7-0ubuntu0.1+raye8.debian.tar.xz
+
+Package: plasma-workspace
+Format: 3.0 (quilt)
+Binary: libbatterycontrol6, libkfontinst6, libkfontinstui6, libklipper6, libklookandfeel6, libkmpris6, libkworkspace6-6, libnotificationmanager1, libtaskmanager6, plasma-session-wayland, plasma-session-x11, plasma-workspace, plasma-workspace-data, plasma-workspace-dev
+Architecture: any all
+Version: 4:6.6.7-0ubuntu0.1+raye9
+Maintainer: Kubuntu Developers <kubuntu-devel@lists.ubuntu.com>
+Original-Maintainer: Debian Qt/KDE Maintainers <debian-qt-kde@lists.debian.org>
+Uploaders: Aurélien COUDERC <coucouf@debian.org>, Patrick Franz <deltaone@debian.org>
+Standards-Version: 4.7.0
+Build-Depends: appmenu-gtk3-module, breeze-dev (>= 4:6.6.5~), cmake (>= 3.16~), debhelper-compat (= 13), dh-sequence-kf6, dh-sequence-pkgkde-symbolshelper, dh-sequence-python3, dh-sequence-sodeps, extra-cmake-modules (>= 6.22.0~), kded6-dev (>= 6.22.0~), kirigami-addons-dev (>= 1.0.0~), knighttime-dev (>= 6.6.5~), kscreenlocker-dev (>= 6.6.5~), kwayland-dev (>= 4:6.6.4~), kwin-dev (>= 4:6.6.7~), libappstreamqt-dev (>= 1.0.0~), libcanberra-dev, libdbus-1-dev, libdrm-dev, libfontconfig-dev, libice-dev, libicu-dev, libkexiv2qt6-dev, libkf6archive-dev (>= 6.22.0~), libkf6auth-dev (>= 6.22.0~), libkf6baloo-dev (>= 6.22.0~), libkf6coreaddons-dev (>= 6.22.0~), libkf6crash-dev (>= 6.22.0~), libkf6dbusaddons-dev (>= 6.22.0~), libkf6declarative-dev (>= 6.22.0~), libkf6doctools-dev (>= 6.22.0~), libkf6globalaccel-dev (>= 6.22.0~), libkf6guiaddons-dev (>= 6.22.0~), libkf6holidays-dev (>= 6.22.0~), libkf6i18n-dev (>= 6.22.0~), libkf6iconthemes-dev (>= 6.22.0~), libkf6idletime-dev (>= 6.22.0~), libkf6itemmodels-dev (>= 6.22.0~), libkf6kcmutils-dev (>= 6.22.0~), libkf6kio-dev (>= 6.22.0~), libkf6networkmanagerqt-dev (>= 6.22.0~), libkf6newstuff-dev (>= 6.22.0~), libkf6notifications-dev (>= 6.22.0~), libkf6notifyconfig-dev (>= 6.22.0~), libkf6package-dev (>= 6.22.0~), libkf6parts-dev (>= 6.22.0~), libkf6prison-dev (>= 6.22.0~), libkf6runner-dev (>= 6.22.0~), libkf6statusnotifieritem-dev (>= 6.22.0~), libkf6svg-dev (>= 6.22.0~), libkf6texteditor-dev (>= 6.22.0~), libkf6textwidgets-dev (>= 6.22.0~), libkf6unitconversion-dev (>= 6.22.0~), libkf6userfeedback-dev (>= 6.22.0~), libkf6wallet-dev (>= 6.22.0~), libkirigami-dev (>= 6.22.0~), libkpipewire-dev (>= 6.6.7~), libkscreen-dev (>= 4:6.6.4~), libksysguard-dev (>= 4:6.6.7~), liblayershellqtinterface-dev (>= 6.6.4~), libphonon4qt6-dev (>= 4:4.6.60~), libphonon4qt6experimental-dev, libpipewire-0.3-dev, libplasma-dev (>= 6.6.7~), libplasma5support-dev (>= 4:6.6.7~), libplasmaactivities-dev (>= 6.6.4~), libplasmaactivitiesstats-dev (>= 6.6.4~), libpolkit-qt6-1-dev, libqalculate-dev (>= 2.0~), libquickcharts-dev (>= 6.22.0~), libsm-dev, libsystemd-dev, libudev-dev, libwayland-dev, libx11-dev, libxcb-composite0-dev, libxcb-cursor-dev, libxcb-damage0-dev, libxcb-image0-dev, libxcb-randr0-dev, libxcb-shape0-dev, libxcb-util-dev, libxcb-xfixes0-dev, libxcb1-dev, libxcursor-dev, libxfixes-dev, libxft-dev, libxrender-dev, libxtst-dev, pkgconf, plasma-wayland-protocols (>= 1.6~), qcoro-qt6-dev, qml6-module-org-kde-prison (>= 6.22.0~), qt6-5compat-dev (>= 6.10.0~), qt6-base-dev (>= 6.10.0~), qt6-base-dev-tools (>= 6.10.0~), qt6-declarative-dev (>= 6.10.0~), qt6-declarative-private-dev (>= 6.10.0~), qt6-location-dev (>= 6.10.0~), qt6-positioning-dev (>= 6.10.0~), qt6-shadertools-dev (>= 6.10.0~), qt6-svg-dev (>= 6.10.0~), qt6-wayland-dev (>= 6.10.0~), systemd-dev, zlib1g-dev
+Homepage: https://invent.kde.org/plasma/plasma-workspace
+Vcs-Browser: https://code.launchpad.net/~kubuntu-packagers/kubuntu-packaging/+git/plasma-workspace
+Vcs-Git: https://git.launchpad.net/~kubuntu-packagers/kubuntu-packaging/+git/plasma-workspace
+Directory: pool/main/p/plasma-workspace
+Package-List:
+ libbatterycontrol6 deb libs optional arch=any
+ libkfontinst6 deb libs optional arch=any
+ libkfontinstui6 deb libs optional arch=any
+ libklipper6 deb libs optional arch=any
+ libklookandfeel6 deb libs optional arch=any
+ libkmpris6 deb libs optional arch=any
+ libkworkspace6-6 deb libs optional arch=any
+ libnotificationmanager1 deb libs optional arch=any
+ libtaskmanager6 deb libs optional arch=any
+ plasma-session-wayland deb kde optional arch=any
+ plasma-session-x11 deb kde optional arch=any
+ plasma-workspace deb kde optional arch=any
+ plasma-workspace-data deb kde optional arch=all
+ plasma-workspace-dev deb libdevel optional arch=any
+Checksums-Sha256:
+ cfa16118b94273dfdc99890cbdc8debb819b365724f59baf89fbd7910e58a460 5011 plasma-workspace_6.6.7-0ubuntu0.1+raye9.dsc
+ f1883cc9d7884ea35d765fcfbaee407c45d149609b330144fa9ddfe101e1b4ab 19353412 plasma-workspace_6.6.7.orig.tar.xz
+ a6b6b75259bbc9c975d80c8fb137656daa6a0be36410b632f6599021fe1af443 97328 plasma-workspace_6.6.7-0ubuntu0.1+raye9.debian.tar.xz
+
+Package: raye-base
+Format: 3.0 (native)
+Binary: raye-archive-keyring, raye-release, raye-system, raye-desktop, raye-gaming, raye-windows-apps, raye-kernel
+Architecture: all amd64
+Version: 1.0.43
+Maintainer: techoraye <190692880+techoraye@users.noreply.github.com>
+Standards-Version: 4.7.0
+Build-Depends: debhelper-compat (= 13), python3:any, python3-pytest <!nocheck>, keyd <!nocheck>, udev <!nocheck>
+Vcs-Git: https://github.com/Raye-Linux/iso.git
+Directory: pool/main/r/raye-base
+Package-List:
+ raye-archive-keyring deb misc optional arch=all
+ raye-desktop deb misc optional arch=all
+ raye-gaming deb misc optional arch=all
+ raye-kernel deb misc optional arch=all
+ raye-release deb misc optional arch=all
+ raye-system deb misc optional arch=amd64
+ raye-windows-apps deb misc optional arch=all
+Checksums-Sha256:
+ c80ab5ca1e48d702c5bad908b656561082817dd9201d95172118a9beb1353ae9 1037 raye-base_1.0.43.dsc
+ 0ea165395eef30a99ad5d124b5bcf74021efb382e431f352cdc63700eb72eb80 431236 raye-base_1.0.43.tar.xz
+
+Package: raye-base
+Format: 3.0 (native)
+Binary: raye-archive-keyring, raye-release, raye-system, raye-desktop, raye-gaming, raye-windows-apps, raye-kernel
+Architecture: all amd64
+Version: 1.0.45
+Maintainer: techoraye <190692880+techoraye@users.noreply.github.com>
+Standards-Version: 4.7.0
+Build-Depends: debhelper-compat (= 13), python3:any, python3-pytest <!nocheck>, keyd <!nocheck>, udev <!nocheck>
+Vcs-Git: https://github.com/Raye-Linux/iso.git
+Directory: pool/main/r/raye-base
+Package-List:
+ raye-archive-keyring deb misc optional arch=all
+ raye-desktop deb misc optional arch=all
+ raye-gaming deb misc optional arch=all
+ raye-kernel deb misc optional arch=all
+ raye-release deb misc optional arch=all
+ raye-system deb misc optional arch=amd64
+ raye-windows-apps deb misc optional arch=all
+Checksums-Sha256:
+ e80b6560e2cf7c43fc3687efa754eea9f106e9e3d52520b0ead0e293af42576c 1037 raye-base_1.0.45.dsc
+ 3872416df985f7de3edf54e7743d4f827e5c4f42f2e9be16fc2018c34ea5ebd0 573824 raye-base_1.0.45.tar.xz
+
+Package: raye-base
+Format: 3.0 (native)
+Binary: raye-archive-keyring, raye-release, raye-system, raye-desktop, raye-gaming, raye-windows-apps, raye-kernel
+Architecture: all amd64
+Version: 1.0.46
+Maintainer: techoraye <190692880+techoraye@users.noreply.github.com>
+Standards-Version: 4.7.0
+Build-Depends: debhelper-compat (= 13), python3:any, python3-pytest <!nocheck>, keyd <!nocheck>, udev <!nocheck>
+Vcs-Git: https://github.com/Raye-Linux/iso.git
+Directory: pool/main/r/raye-base
+Package-List:
+ raye-archive-keyring deb misc optional arch=all
+ raye-desktop deb misc optional arch=all
+ raye-gaming deb misc optional arch=all
+ raye-kernel deb misc optional arch=all
+ raye-release deb misc optional arch=all
+ raye-system deb misc optional arch=amd64
+ raye-windows-apps deb misc optional arch=all
+Checksums-Sha256:
+ 1ff6ae42f67df606998b5db3bb7a3eb7716eb23eaf404ab4ebd9b8d285e9c9db 1037 raye-base_1.0.46.dsc
+ 49d287be6d8b8428dc81550e1cb0fec908b7997d20fb19fd216c130f09e47349 574896 raye-base_1.0.46.tar.xz
+
+Package: raye-base
+Format: 3.0 (native)
+Binary: raye-archive-keyring, raye-release, raye-system, raye-desktop, raye-gaming, raye-windows-apps, raye-kernel
+Architecture: all amd64
+Version: 1.0.47
+Maintainer: techoraye <190692880+techoraye@users.noreply.github.com>
+Standards-Version: 4.7.0
+Build-Depends: debhelper-compat (= 13), python3:any, python3-pytest <!nocheck>, keyd <!nocheck>, udev <!nocheck>
+Vcs-Git: https://github.com/Raye-Linux/iso.git
+Directory: pool/main/r/raye-base
+Package-List:
+ raye-archive-keyring deb misc optional arch=all
+ raye-desktop deb misc optional arch=all
+ raye-gaming deb misc optional arch=all
+ raye-kernel deb misc optional arch=all
+ raye-release deb misc optional arch=all
+ raye-system deb misc optional arch=amd64
+ raye-windows-apps deb misc optional arch=all
+Checksums-Sha256:
+ 20021d0362937dbd91f26be920919ad3336a2b525c0f0d56dc7e63b6d42ad835 1037 raye-base_1.0.47.dsc
+ e4c908ace0f4b6c2d58020a6176a13e55eb5cf97bfc88381cfbff5d5a2b0cb68 435560 raye-base_1.0.47.tar.xz
+
+Package: raye-base
+Format: 3.0 (native)
+Binary: raye-archive-keyring, raye-release, raye-system, raye-desktop, raye-gaming, raye-windows-apps, raye-kernel
+Architecture: all amd64
+Version: 1.0.48.1.1
+Maintainer: techoraye <190692880+techoraye@users.noreply.github.com>
+Standards-Version: 4.7.0
+Build-Depends: debhelper-compat (= 13), python3:any, python3-pytest <!nocheck>, keyd <!nocheck>, udev <!nocheck>
+Vcs-Git: https://github.com/Raye-Linux/iso.git
+Directory: pool/main/r/raye-base
+Package-List:
+ raye-archive-keyring deb misc optional arch=all
+ raye-desktop deb misc optional arch=all
+ raye-gaming deb misc optional arch=all
+ raye-kernel deb misc optional arch=all
+ raye-release deb misc optional arch=all
+ raye-system deb misc optional arch=amd64
+ raye-windows-apps deb misc optional arch=all
+Checksums-Sha256:
+ cdd272ff44fdf584a7cf9b0a3c0a1d36c93d316d201cb49eaf1393b94cdbdc69 1053 raye-base_1.0.48.1.1.dsc
+ a1e660015b304e56747444850e9cabcc4862de0a0d16bab4192320f41323bdac 445016 raye-base_1.0.48.1.1.tar.xz
+
+Package: raye-base
+Format: 3.0 (native)
+Binary: raye-archive-keyring, raye-release, raye-system, raye-desktop, raye-gaming, raye-windows-apps, raye-kernel
+Architecture: all amd64
+Version: 1.0.48.1.2
+Maintainer: techoraye <190692880+techoraye@users.noreply.github.com>
+Standards-Version: 4.7.0
+Build-Depends: debhelper-compat (= 13), python3:any, python3-pytest <!nocheck>, keyd <!nocheck>, udev <!nocheck>
+Vcs-Git: https://github.com/Raye-Linux/iso.git
+Directory: pool/main/r/raye-base
+Package-List:
+ raye-archive-keyring deb misc optional arch=all
+ raye-desktop deb misc optional arch=all
+ raye-gaming deb misc optional arch=all
+ raye-kernel deb misc optional arch=all
+ raye-release deb misc optional arch=all
+ raye-system deb misc optional arch=amd64
+ raye-windows-apps deb misc optional arch=all
+Checksums-Sha256:
+ b2edcf561cf3373e363a366a9229909df3077a77257d82aed3007223ff85b599 1053 raye-base_1.0.48.1.2.dsc
+ 3b83e0702c84e45416275aa0c2099b33d1026d104b1c1b993004cbfc742addcc 450716 raye-base_1.0.48.1.2.tar.xz
+
+Package: raye-base
+Format: 3.0 (native)
+Binary: raye-archive-keyring, raye-release, raye-system, raye-desktop, raye-gaming, raye-windows-apps, raye-kernel
+Architecture: all amd64
+Version: 1.0.48.1.3
+Maintainer: techoraye <190692880+techoraye@users.noreply.github.com>
+Standards-Version: 4.7.0
+Build-Depends: debhelper-compat (= 13), python3:any, python3-pytest <!nocheck>, keyd <!nocheck>, udev <!nocheck>
+Vcs-Git: https://github.com/Raye-Linux/iso.git
+Directory: pool/main/r/raye-base
+Package-List:
+ raye-archive-keyring deb misc optional arch=all
+ raye-desktop deb misc optional arch=all
+ raye-gaming deb misc optional arch=all
+ raye-kernel deb misc optional arch=all
+ raye-release deb misc optional arch=all
+ raye-system deb misc optional arch=amd64
+ raye-windows-apps deb misc optional arch=all
+Checksums-Sha256:
+ a6ba86e6c7dbdc6a4dbdc91523f9107c3ce93654a9e49024ea30cb7fee622922 1053 raye-base_1.0.48.1.3.dsc
+ e5d23e36fd5607313fbb628a8f371d902e1d2eb33cccc6934f3e4957602d33fa 450728 raye-base_1.0.48.1.3.tar.xz
+
+Package: raye-base
+Format: 3.0 (native)
+Binary: raye-archive-keyring, raye-release, raye-system, raye-desktop, raye-gaming, raye-windows-apps, raye-kernel
+Architecture: all amd64
+Version: 1.0.48.1
+Maintainer: techoraye <190692880+techoraye@users.noreply.github.com>
+Standards-Version: 4.7.0
+Build-Depends: debhelper-compat (= 13), python3:any, python3-pytest <!nocheck>, keyd <!nocheck>, udev <!nocheck>
+Vcs-Git: https://github.com/Raye-Linux/iso.git
+Directory: pool/main/r/raye-base
+Package-List:
+ raye-archive-keyring deb misc optional arch=all
+ raye-desktop deb misc optional arch=all
+ raye-gaming deb misc optional arch=all
+ raye-kernel deb misc optional arch=all
+ raye-release deb misc optional arch=all
+ raye-system deb misc optional arch=amd64
+ raye-windows-apps deb misc optional arch=all
+Checksums-Sha256:
+ 52f8d8a4f977c982252ecb70d35ef93f78845436b95941864df9e16300d4313d 1045 raye-base_1.0.48.1.dsc
+ 1995fed4874252f6279e615d2f8a518a7ef73ca11c77a090a91447bd04d2615c 443892 raye-base_1.0.48.1.tar.xz
+
+Package: raye-base
+Format: 3.0 (native)
+Binary: raye-archive-keyring, raye-release, raye-system, raye-desktop, raye-gaming, raye-windows-apps, raye-kernel
+Architecture: all amd64
+Version: 1.0.48
+Maintainer: techoraye <190692880+techoraye@users.noreply.github.com>
+Standards-Version: 4.7.0
+Build-Depends: debhelper-compat (= 13), python3:any, python3-pytest <!nocheck>, keyd <!nocheck>, udev <!nocheck>
+Vcs-Git: https://github.com/Raye-Linux/iso.git
+Directory: pool/main/r/raye-base
+Package-List:
+ raye-archive-keyring deb misc optional arch=all
+ raye-desktop deb misc optional arch=all
+ raye-gaming deb misc optional arch=all
+ raye-kernel deb misc optional arch=all
+ raye-release deb misc optional arch=all
+ raye-system deb misc optional arch=amd64
+ raye-windows-apps deb misc optional arch=all
+Checksums-Sha256:
+ f251642a1e8ee850817ff717c98e90ab184265bbce3ba55a48431c440a636711 1037 raye-base_1.0.48.dsc
+ c0934a6acfb32fa3dd489a09753b123e3e4ba9b84f2c63b5f8fdc892a6603641 442516 raye-base_1.0.48.tar.xz
+
+Package: raye-dotnet-desktop
+Format: 3.0 (native)
+Binary: raye-dotnet-desktop
+Architecture: all
+Version: 0.1.0
+Maintainer: techoraye <190692880+techoraye@users.noreply.github.com>
+Standards-Version: 4.7.0
+Build-Depends: debhelper-compat (= 13), bash
+Vcs-Git: https://github.com/Raye-Linux/iso.git
+Directory: pool/main/r/raye-dotnet-desktop
+Package-List:
+ raye-dotnet-desktop deb devel optional arch=all
+Checksums-Sha256:
+ 88c13d350b03ed98bf1b1ce68c5725232ad659196fcaa3e93a1c3fbb8510e343 656 raye-dotnet-desktop_0.1.0.dsc
+ 4b08bc835151a282a79ab1cf74b77550a11c616a96e53d203e7c84941a12cb11 4584 raye-dotnet-desktop_0.1.0.tar.xz
+
+Package: raye-files
+Format: 3.0 (native)
+Binary: raye-files
+Architecture: any
+Version: 25.12.3+raye23
+Maintainer: techoraye <190692880+techoraye@users.noreply.github.com>
+Standards-Version: 4.7.3
+Build-Depends: cmake (>= 3.16~), dbus-daemon <!nocheck>, debhelper-compat (= 13), desktop-file-utils <!nocheck>, dh-sequence-kf6, extra-cmake-modules (>= 6.9.0~), python3, gettext, kio-extras <!nocheck>, libraye-archive-dev (>= 0.3~beta1), libbaloowidgets-dev (>= 4:25.12.3~), libdolphinvcs-dev (>= 4:25.12.3~), libkf6baloo-dev (>= 6.9.0~), libkf6bookmarks-dev (>= 6.9.0~), libkf6codecs-dev (>= 6.9.0~), libkf6colorscheme-dev (>= 6.9.0~), libkf6completion-dev (>= 6.9.0~), libkf6config-dev (>= 6.9.0~), libkf6coreaddons-dev (>= 6.9.0~), libkf6crash-dev (>= 6.9.0~), libkf6dbusaddons-dev (>= 6.9.0~), libkf6filemetadata-dev (>= 6.9.0~), libkf6guiaddons-dev (>= 6.9.0~), libkf6i18n-dev (>= 6.9.0~), libkf6iconthemes-dev (>= 6.9.0~), libkf6kcmutils-dev (>= 6.9.0~), libkf6kio-dev (>= 6.9.0~), libkf6newstuff-dev (>= 6.9.0~), libkf6notifications-dev (>= 6.9.0~), libkf6parts-dev (>= 6.9.0~), libkf6purpose-dev, libkf6solid-dev (>= 6.9.0~), libkf6texteditor-dev, libkf6textwidgets-dev (>= 6.9.0~), libkf6userfeedback-dev (>= 6.9.0~), libkf6wallet-dev (>= 6.9.0~), libkf6widgetsaddons-dev (>= 6.9.0~), libkf6windowsystem-dev (>= 6.9.0~), libpackagekitqt6-dev, locales-all <!nocheck>, libphonon4qt6-dev, libphonon4qt6experimental-dev, libplasmaactivities-dev, libplasmaactivitiesstats-dev, pkgconf, plasma-wayland-protocols, qt6-base-dev (>= 6.4.0~), qt6-base-private-dev, qt6-declarative-dev (>= 6.4.0~), qt6-multimedia-dev (>= 6.4.0~), qt6-wayland-dev
+Homepage: https://github.com/techoraye
+Directory: pool/main/r/raye-files
+Package-List:
+ raye-files deb kde optional arch=any
+Checksums-Sha256:
+ a155b31f8a850f5aa1f3e973a984e42a4b03f657ee55dcc61def4491e39aea43 2039 raye-files_25.12.3+raye23.dsc
+ 398d5f933ee232292fb564c69050d36182e215274caf8d616df82bb85ec1365c 6620968 raye-files_25.12.3+raye23.tar.xz
+
+Package: raye-files
+Format: 3.0 (native)
+Binary: raye-files
+Architecture: any
+Version: 25.12.3+raye24
+Maintainer: techoraye <190692880+techoraye@users.noreply.github.com>
+Standards-Version: 4.7.3
+Build-Depends: cmake (>= 3.16~), dbus-daemon <!nocheck>, debhelper-compat (= 13), desktop-file-utils <!nocheck>, dh-sequence-kf6, extra-cmake-modules (>= 6.9.0~), python3, gettext, kio-extras <!nocheck>, libraye-archive-dev (>= 0.3~beta1), libbaloowidgets-dev (>= 4:25.12.3~), libdolphinvcs-dev (>= 4:25.12.3~), libkf6baloo-dev (>= 6.9.0~), libkf6bookmarks-dev (>= 6.9.0~), libkf6codecs-dev (>= 6.9.0~), libkf6colorscheme-dev (>= 6.9.0~), libkf6completion-dev (>= 6.9.0~), libkf6config-dev (>= 6.9.0~), libkf6coreaddons-dev (>= 6.9.0~), libkf6crash-dev (>= 6.9.0~), libkf6dbusaddons-dev (>= 6.9.0~), libkf6filemetadata-dev (>= 6.9.0~), libkf6guiaddons-dev (>= 6.9.0~), libkf6i18n-dev (>= 6.9.0~), libkf6iconthemes-dev (>= 6.9.0~), libkf6kcmutils-dev (>= 6.9.0~), libkf6kio-dev (>= 6.9.0~), libkf6newstuff-dev (>= 6.9.0~), libkf6notifications-dev (>= 6.9.0~), libkf6parts-dev (>= 6.9.0~), libkf6purpose-dev, libkf6solid-dev (>= 6.9.0~), libkf6texteditor-dev, libkf6textwidgets-dev (>= 6.9.0~), libkf6userfeedback-dev (>= 6.9.0~), libkf6wallet-dev (>= 6.9.0~), libkf6widgetsaddons-dev (>= 6.9.0~), libkf6windowsystem-dev (>= 6.9.0~), libpackagekitqt6-dev, locales-all <!nocheck>, libphonon4qt6-dev, libphonon4qt6experimental-dev, libplasmaactivities-dev, libplasmaactivitiesstats-dev, pkgconf, plasma-wayland-protocols, qt6-base-dev (>= 6.4.0~), qt6-base-private-dev, qt6-declarative-dev (>= 6.4.0~), qt6-multimedia-dev (>= 6.4.0~), qt6-wayland-dev
+Homepage: https://github.com/techoraye
+Directory: pool/main/r/raye-files
+Package-List:
+ raye-files deb kde optional arch=any
+Checksums-Sha256:
+ 340394c187f2573a6c68ee206c4188e0cb28391377176b1c4baf6520c5699b9b 2039 raye-files_25.12.3+raye24.dsc
+ a2253bc30f75eefdb98d1f6e1ce2f2e81188cbf6024f6d6ea09b0d2236285e0f 6622248 raye-files_25.12.3+raye24.tar.xz
+
+Package: raye-settings
+Format: 3.0 (native)
+Binary: raye-settings
+Architecture: any
+Version: 2.0.19
+Maintainer: techoraye <190692880+techoraye@users.noreply.github.com>
+Standards-Version: 4.7.0
+Build-Depends: debhelper-compat (= 13), cmake, python3-pytest, libargon2-1, libpam0g-dev, extra-cmake-modules, pkgconf, qt6-base-dev, qt6-declarative-dev, qt6-multimedia-dev, libkf6coreaddons-dev, libkf6i18n-dev, libkf6kcmutils-dev, libkirigami-dev, libkf6config-dev, libkf6dbusaddons-dev, libkf6kio-dev, libkf6solid-dev, libkf6notifications-dev, libkf6windowsystem-dev, libkf6networkmanagerqt-dev, libkf6bluezqt-dev, libkf6pulseaudioqt-dev, libpulse-dev, libkscreen-dev, liblayershellqtinterface-dev, qml6-module-org-kde-layershell, libpackagekitqt6-dev, libflatpak-dev, libcrypt-dev, qml6-module-org-kde-kirigami, qml6-module-qtquick-controls, qml6-module-qtquick-layouts, qml6-module-qtquick-templates, qml6-module-org-kde-kcmutils, qml6-module-qtmultimedia, python3-dbusmock, dbus, python3, openssl, iproute2
+Vcs-Git: https://github.com/Raye-Linux/settings.git
+Directory: pool/main/r/raye-settings
+Package-List:
+ raye-settings deb kde optional arch=any
+Checksums-Sha256:
+ a5f95546c3d1b9dbf79b5eaa8fb1b3d3344a273fbd747cc68089c2f3a0b3fd80 1404 raye-settings_2.0.19.dsc
+ 7962c1950d91b3b93bcb00ea5cd17e7e1dd24e3fa96f848d95ba922717adcfad 1346504 raye-settings_2.0.19.tar.xz
+
+Package: raye-settings
+Format: 3.0 (native)
+Binary: raye-settings
+Architecture: any
+Version: 2.0.20
+Maintainer: techoraye <190692880+techoraye@users.noreply.github.com>
+Standards-Version: 4.7.0
+Build-Depends: debhelper-compat (= 13), cmake, python3-pytest, libargon2-1, libpam0g-dev, extra-cmake-modules, pkgconf, qt6-base-dev, qt6-declarative-dev, qt6-multimedia-dev, libkf6coreaddons-dev, libkf6i18n-dev, libkf6kcmutils-dev, libkirigami-dev, libkf6config-dev, libkf6dbusaddons-dev, libkf6kio-dev, libkf6solid-dev, libkf6notifications-dev, libkf6windowsystem-dev, libkf6networkmanagerqt-dev, libkf6bluezqt-dev, libkf6pulseaudioqt-dev, libpulse-dev, libkscreen-dev, liblayershellqtinterface-dev, qml6-module-org-kde-layershell, libpackagekitqt6-dev, libflatpak-dev, libcrypt-dev, qml6-module-org-kde-kirigami, qml6-module-qtquick-controls, qml6-module-qtquick-layouts, qml6-module-qtquick-templates, qml6-module-org-kde-kcmutils, qml6-module-qtmultimedia, python3-dbusmock, dbus, python3, openssl, iproute2
+Vcs-Git: https://github.com/Raye-Linux/settings.git
+Directory: pool/main/r/raye-settings
+Package-List:
+ raye-settings deb kde optional arch=any
+Checksums-Sha256:
+ ec06409d75471b27df79cc7a2f84b5973713e1a5350e621ee5a1fc80db02e451 1404 raye-settings_2.0.20.dsc
+ 15c497c017795dffb774f5c3f36a87996412f5fc61425901dbe69acfb511d77b 1387400 raye-settings_2.0.20.tar.xz
+
+Package: raye-settings
+Format: 3.0 (native)
+Binary: raye-settings
+Architecture: any
+Version: 2.0.24.1
+Maintainer: techoraye <190692880+techoraye@users.noreply.github.com>
+Standards-Version: 4.7.0
+Build-Depends: debhelper-compat (= 13), cmake, python3-pytest, libargon2-1, libpam0g-dev, extra-cmake-modules, pkgconf, qt6-base-dev, qt6-declarative-dev, qt6-multimedia-dev, libkf6coreaddons-dev, libkf6i18n-dev, libkf6kcmutils-dev, libkirigami-dev, libkf6config-dev, libkf6dbusaddons-dev, libkf6kio-dev, libkf6solid-dev, libkf6notifications-dev, libkf6windowsystem-dev, libkf6networkmanagerqt-dev, libkf6bluezqt-dev, libkf6pulseaudioqt-dev, libpulse-dev, libkscreen-dev, liblayershellqtinterface-dev, qml6-module-org-kde-layershell, libpackagekitqt6-dev, libflatpak-dev, libcrypt-dev, qml6-module-org-kde-kirigami, qml6-module-qtquick-controls, qml6-module-qtquick-layouts, qml6-module-qtquick-templates, qml6-module-org-kde-kcmutils, qml6-module-qtmultimedia, python3-dbusmock, dbus, python3, openssl, iproute2
+Vcs-Git: https://github.com/Raye-Linux/settings.git
+Directory: pool/main/r/raye-settings
+Package-List:
+ raye-settings deb kde optional arch=any
+Checksums-Sha256:
+ eb50f81cb859e7dfc6a45d561e02a1e424bef67954dd641043176772e95c81b8 1412 raye-settings_2.0.24.1.dsc
+ 68f22c909d3f986d210454e7f301dfb64cbd0c2df7ffcb94c962d0866d1d3be5 1395476 raye-settings_2.0.24.1.tar.xz
+
+Package: raye-settings
+Format: 3.0 (native)
+Binary: raye-settings
+Architecture: any
+Version: 2.0.24
+Maintainer: techoraye <190692880+techoraye@users.noreply.github.com>
+Standards-Version: 4.7.0
+Build-Depends: debhelper-compat (= 13), cmake, python3-pytest, libargon2-1, libpam0g-dev, extra-cmake-modules, pkgconf, qt6-base-dev, qt6-declarative-dev, qt6-multimedia-dev, libkf6coreaddons-dev, libkf6i18n-dev, libkf6kcmutils-dev, libkirigami-dev, libkf6config-dev, libkf6dbusaddons-dev, libkf6kio-dev, libkf6solid-dev, libkf6notifications-dev, libkf6windowsystem-dev, libkf6networkmanagerqt-dev, libkf6bluezqt-dev, libkf6pulseaudioqt-dev, libpulse-dev, libkscreen-dev, liblayershellqtinterface-dev, qml6-module-org-kde-layershell, libpackagekitqt6-dev, libflatpak-dev, libcrypt-dev, qml6-module-org-kde-kirigami, qml6-module-qtquick-controls, qml6-module-qtquick-layouts, qml6-module-qtquick-templates, qml6-module-org-kde-kcmutils, qml6-module-qtmultimedia, python3-dbusmock, dbus, python3, openssl, iproute2
+Vcs-Git: https://github.com/Raye-Linux/settings.git
+Directory: pool/main/r/raye-settings
+Package-List:
+ raye-settings deb kde optional arch=any
+Checksums-Sha256:
+ 6f356632613c576b98ac2174c74cf65bd765a114c232feccda6fa9b751ac8d48 1404 raye-settings_2.0.24.dsc
+ 6f4482dc173d79ee9b7f8bdeb733f8288651e257a991e4b4d26bb0f99220db1e 1394760 raye-settings_2.0.24.tar.xz
+
+Package: raye-theme
+Format: 3.0 (native)
+Binary: raye-theme, raye-style, raye-icon-theme, raye-cursor-theme, raye-sound-theme, raye-shell, raye-hyprland, raye-plasma-standard, plymouth-theme-raye, grub-theme-raye, sddm-theme-raye, raye-polkit-agent
+Architecture: any all
+Version: 1.0.30
+Maintainer: techoraye <190692880+techoraye@users.noreply.github.com>
+Standards-Version: 4.7.0
+Build-Depends: debhelper-compat (= 13), bluedevil <!nocheck>, cmake, dbus-daemon <!nocheck>, git <!nocheck>, extra-cmake-modules, fonts-inter, gettext, hyprland <!nocheck>, grub-common, libkdecorations3-dev, libkf6colorscheme-dev, libkf6config-dev, libkf6coreaddons-dev, libkf6globalaccel-dev, libkf6guiaddons-dev, libkf6i18n-dev, libkf6iconthemes-dev, libkf6kcmutils-dev, libkf6kio-dev, libkf6package-dev, libkf6service-dev, libkf6style-dev, libkf6windowsystem-dev, locales <!nocheck>, libkirigami-dev, libkscreen-dev, liblayershellqtinterface-dev, libplasma-dev, plasma-wayland-protocols, libplasmaactivities-dev, libplasmaactivitiesstats-dev, libpolkit-agent-1-dev, kwin-dev, libdrm-dev, libwayland-dev, ninja-build, plasma-integration, plasma-desktop <!nocheck>, plasma-nm <!nocheck>, plasma-pa <!nocheck>, plasma-workspace <!nocheck>, plasma-workspace-dev, powerdevil <!nocheck>, python3, python3-pytest, qml-qt6, python3-numpy <!nocheck>, python3-pil <!nocheck>, qml6-module-qtmultimedia <!nocheck>, qml6-module-qttest <!nocheck>, qml6-module-qtquick <!nocheck>, qml6-module-qtquick-controls <!nocheck>, qml6-module-qtquick-effects <!nocheck>, qml6-module-qtquick-shapes <!nocheck>, qml6-module-qtquick-templates <!nocheck>, qml6-module-qtquick-virtualkeyboard <!nocheck>, qml6-module-qtquick-window <!nocheck>, qt6-base-dev, qt6-base-private-dev, qt6-declarative-dev, qt6-declarative-dev-tools, qt6-svg-dev, qt6-svg-plugins <!nocheck>
+Vcs-Git: https://github.com/Raye-Linux/theme.git
+Directory: pool/main/r/raye-theme
+Package-List:
+ grub-theme-raye deb x11 optional arch=all
+ plymouth-theme-raye deb x11 optional arch=all
+ raye-cursor-theme deb x11 optional arch=all
+ raye-hyprland deb x11 optional arch=any
+ raye-icon-theme deb x11 optional arch=all
+ raye-plasma-standard deb x11 optional arch=all
+ raye-polkit-agent deb x11 optional arch=any
+ raye-shell deb x11 optional arch=any
+ raye-sound-theme deb x11 optional arch=all
+ raye-style deb x11 optional arch=any
+ raye-theme deb x11 optional arch=all
+ sddm-theme-raye deb x11 optional arch=all
+Checksums-Sha256:
+ fcab252aef6c7aef843e8c71426d804342f855da0a0b9abfebfef79e20dd8ab3 2683 raye-theme_1.0.30.dsc
+ 23843031e610dd96746d70e13b8773fe68a0984cb4bf3afa4f2d3391a1e74f29 10544100 raye-theme_1.0.30.tar.xz
+
+Package: raye-theme
+Format: 3.0 (native)
+Binary: raye-theme, raye-style, raye-icon-theme, raye-cursor-theme, raye-sound-theme, raye-shell, raye-hyprland, raye-plasma-standard, plymouth-theme-raye, grub-theme-raye, sddm-theme-raye, raye-polkit-agent
+Architecture: any all
+Version: 1.0.31
+Maintainer: techoraye <190692880+techoraye@users.noreply.github.com>
+Standards-Version: 4.7.0
+Build-Depends: debhelper-compat (= 13), bluedevil <!nocheck>, cmake, dbus-daemon <!nocheck>, git <!nocheck>, extra-cmake-modules, fonts-inter, gettext, hyprland <!nocheck>, grub-common, libkdecorations3-dev, libkf6colorscheme-dev, libkf6config-dev, libkf6coreaddons-dev, libkf6globalaccel-dev, libkf6guiaddons-dev, libkf6i18n-dev, libkf6iconthemes-dev, libkf6kcmutils-dev, libkf6kio-dev, libkf6package-dev, libkf6service-dev, libkf6style-dev, libkf6windowsystem-dev, locales <!nocheck>, libkirigami-dev, libkscreen-dev, liblayershellqtinterface-dev, libplasma-dev, plasma-wayland-protocols, libplasmaactivities-dev, libplasmaactivitiesstats-dev, libpolkit-agent-1-dev, kwin-dev, libdrm-dev, libwayland-dev, ninja-build, plasma-integration, plasma-desktop <!nocheck>, plasma-nm <!nocheck>, plasma-pa <!nocheck>, plasma-workspace <!nocheck>, plasma-workspace-dev, powerdevil <!nocheck>, python3, python3-pytest, qml-qt6, python3-numpy <!nocheck>, python3-pil <!nocheck>, qml6-module-qtmultimedia <!nocheck>, qml6-module-qttest <!nocheck>, qml6-module-qtquick <!nocheck>, qml6-module-qtquick-controls <!nocheck>, qml6-module-qtquick-effects <!nocheck>, qml6-module-qtquick-shapes <!nocheck>, qml6-module-qtquick-templates <!nocheck>, qml6-module-qtquick-virtualkeyboard <!nocheck>, qml6-module-qtquick-window <!nocheck>, qt6-base-dev, qt6-base-private-dev, qt6-declarative-dev, qt6-declarative-dev-tools, qt6-svg-dev, qt6-svg-plugins <!nocheck>
+Vcs-Git: https://github.com/Raye-Linux/theme.git
+Directory: pool/main/r/raye-theme
+Package-List:
+ grub-theme-raye deb x11 optional arch=all
+ plymouth-theme-raye deb x11 optional arch=all
+ raye-cursor-theme deb x11 optional arch=all
+ raye-hyprland deb x11 optional arch=any
+ raye-icon-theme deb x11 optional arch=all
+ raye-plasma-standard deb x11 optional arch=all
+ raye-polkit-agent deb x11 optional arch=any
+ raye-shell deb x11 optional arch=any
+ raye-sound-theme deb x11 optional arch=all
+ raye-style deb x11 optional arch=any
+ raye-theme deb x11 optional arch=all
+ sddm-theme-raye deb x11 optional arch=all
+Checksums-Sha256:
+ 8c43322e69ef9956fb2738a376d9d586887e91d1f5958753441056b244582599 2683 raye-theme_1.0.31.dsc
+ 0255c5315175394fcfc1d4fc0076951bb5631f5b253447c9b86fe16fe058e715 10579332 raye-theme_1.0.31.tar.xz
+
+Package: raye-theme
+Format: 3.0 (native)
+Binary: raye-theme, raye-style, raye-icon-theme, raye-cursor-theme, raye-sound-theme, raye-shell, raye-hyprland, raye-plasma-standard, plymouth-theme-raye, grub-theme-raye, sddm-theme-raye, raye-polkit-agent
+Architecture: any all
+Version: 1.0.33
+Maintainer: techoraye <190692880+techoraye@users.noreply.github.com>
+Standards-Version: 4.7.0
+Build-Depends: debhelper-compat (= 13), bluedevil <!nocheck>, cmake, dbus-daemon <!nocheck>, git <!nocheck>, extra-cmake-modules, fonts-inter, gettext, hyprland <!nocheck>, grub-common, libkdecorations3-dev, libkf6colorscheme-dev, libkf6config-dev, libkf6coreaddons-dev, libkf6globalaccel-dev, libkf6guiaddons-dev, libkf6i18n-dev, libkf6iconthemes-dev, libkf6kcmutils-dev, libkf6kio-dev, libkf6package-dev, libkf6service-dev, libkf6style-dev, libkf6windowsystem-dev, locales <!nocheck>, libkirigami-dev, libkscreen-dev, liblayershellqtinterface-dev, libplasma-dev, plasma-wayland-protocols, libplasmaactivities-dev, libplasmaactivitiesstats-dev, libpolkit-agent-1-dev, kwin-dev, libdrm-dev, libwayland-dev, ninja-build, plasma-integration, plasma-desktop <!nocheck>, plasma-nm <!nocheck>, plasma-pa <!nocheck>, plasma-workspace <!nocheck>, plasma-workspace-dev, powerdevil <!nocheck>, python3, python3-pytest, qml-qt6, python3-numpy <!nocheck>, python3-pil <!nocheck>, qml6-module-qtmultimedia <!nocheck>, qml6-module-qttest <!nocheck>, qml6-module-qtquick <!nocheck>, qml6-module-qtquick-controls <!nocheck>, qml6-module-qtquick-effects <!nocheck>, qml6-module-qtquick-shapes <!nocheck>, qml6-module-qtquick-templates <!nocheck>, qml6-module-qtquick-virtualkeyboard <!nocheck>, qml6-module-qtquick-window <!nocheck>, qt6-base-dev, qt6-base-private-dev, qt6-declarative-dev, qt6-declarative-dev-tools, qt6-svg-dev, qt6-svg-plugins <!nocheck>
+Vcs-Git: https://github.com/Raye-Linux/theme.git
+Directory: pool/main/r/raye-theme
+Package-List:
+ grub-theme-raye deb x11 optional arch=all
+ plymouth-theme-raye deb x11 optional arch=all
+ raye-cursor-theme deb x11 optional arch=all
+ raye-hyprland deb x11 optional arch=any
+ raye-icon-theme deb x11 optional arch=all
+ raye-plasma-standard deb x11 optional arch=all
+ raye-polkit-agent deb x11 optional arch=any
+ raye-shell deb x11 optional arch=any
+ raye-sound-theme deb x11 optional arch=all
+ raye-style deb x11 optional arch=any
+ raye-theme deb x11 optional arch=all
+ sddm-theme-raye deb x11 optional arch=all
+Checksums-Sha256:
+ 12881253bd82450b2962f1164e3984f5980b35a4c3b762ad3c79b513db3ae8d7 2683 raye-theme_1.0.33.dsc
+ 8a08c7657c381eeb309a843a82d02b12b2a75973c7f9ef17f6ad7eb7d636aa65 10582168 raye-theme_1.0.33.tar.xz
+
+Package: raye-theme
+Format: 3.0 (native)
+Binary: raye-theme, raye-style, raye-icon-theme, raye-cursor-theme, raye-sound-theme, raye-shell, raye-hyprland, raye-plasma-standard, plymouth-theme-raye, grub-theme-raye, sddm-theme-raye, raye-polkit-agent
+Architecture: any all
+Version: 1.0.35
+Maintainer: techoraye <190692880+techoraye@users.noreply.github.com>
+Standards-Version: 4.7.0
+Build-Depends: debhelper-compat (= 13), bluedevil <!nocheck>, cmake, dbus-daemon <!nocheck>, git <!nocheck>, extra-cmake-modules, fonts-inter, gettext, hyprland <!nocheck>, grub-common, libkdecorations3-dev, libkf6colorscheme-dev, libkf6config-dev, libkf6coreaddons-dev, libkf6globalaccel-dev, libkf6guiaddons-dev, libkf6i18n-dev, libkf6iconthemes-dev, libkf6kcmutils-dev, libkf6kio-dev, libkf6package-dev, libkf6service-dev, libkf6style-dev, libkf6windowsystem-dev, locales <!nocheck>, libkirigami-dev, libkscreen-dev, liblayershellqtinterface-dev, libplasma-dev, plasma-wayland-protocols, libplasmaactivities-dev, libplasmaactivitiesstats-dev, libpolkit-agent-1-dev, kwin-dev, libdrm-dev, libwayland-dev, ninja-build, plasma-integration, plasma-desktop <!nocheck>, plasma-nm <!nocheck>, plasma-pa <!nocheck>, plasma-workspace <!nocheck>, plasma-workspace-dev, powerdevil <!nocheck>, python3, python3-pytest, qml-qt6, python3-numpy <!nocheck>, python3-pil <!nocheck>, qml6-module-qtmultimedia <!nocheck>, qml6-module-qttest <!nocheck>, qml6-module-qtquick <!nocheck>, qml6-module-qtquick-controls <!nocheck>, qml6-module-qtquick-effects <!nocheck>, qml6-module-qtquick-shapes <!nocheck>, qml6-module-qtquick-templates <!nocheck>, qml6-module-qtquick-virtualkeyboard <!nocheck>, qml6-module-qtquick-window <!nocheck>, qt6-base-dev, qt6-base-private-dev, qt6-declarative-dev, qt6-declarative-dev-tools, qt6-svg-dev, qt6-svg-plugins <!nocheck>
+Vcs-Git: https://github.com/Raye-Linux/theme.git
+Directory: pool/main/r/raye-theme
+Package-List:
+ grub-theme-raye deb x11 optional arch=all
+ plymouth-theme-raye deb x11 optional arch=all
+ raye-cursor-theme deb x11 optional arch=all
+ raye-hyprland deb x11 optional arch=any
+ raye-icon-theme deb x11 optional arch=all
+ raye-plasma-standard deb x11 optional arch=all
+ raye-polkit-agent deb x11 optional arch=any
+ raye-shell deb x11 optional arch=any
+ raye-sound-theme deb x11 optional arch=all
+ raye-style deb x11 optional arch=any
+ raye-theme deb x11 optional arch=all
+ sddm-theme-raye deb x11 optional arch=all
+Checksums-Sha256:
+ 7baf81420feb56b9b9b325e07382b4ed9dd137f89eeaee56fd52340869b23ec8 2683 raye-theme_1.0.35.dsc
+ eda8fc9a397835f08fffe63827c8921c67a14c3a86c5edaf327a5ea8b0ec88b1 10587432 raye-theme_1.0.35.tar.xz
+
+Package: raye-theme
+Format: 3.0 (native)
+Binary: raye-theme, raye-style, raye-icon-theme, raye-cursor-theme, raye-sound-theme, raye-shell, raye-hyprland, raye-plasma-standard, plymouth-theme-raye, grub-theme-raye, sddm-theme-raye, raye-polkit-agent
+Architecture: any all
+Version: 1.0.37.1
+Maintainer: techoraye <190692880+techoraye@users.noreply.github.com>
+Standards-Version: 4.7.0
+Build-Depends: debhelper-compat (= 13), bluedevil <!nocheck>, cmake, dbus-daemon <!nocheck>, git <!nocheck>, extra-cmake-modules, fonts-inter, gettext, hyprland <!nocheck>, grub-common, libkdecorations3-dev, libkf6colorscheme-dev, libkf6config-dev, libkf6coreaddons-dev, libkf6globalaccel-dev, libkf6guiaddons-dev, libkf6i18n-dev, libkf6iconthemes-dev, libkf6kcmutils-dev, libkf6kio-dev, libkf6package-dev, libkf6service-dev, libkf6style-dev, libkf6windowsystem-dev, locales <!nocheck>, libkirigami-dev, libkscreen-dev, liblayershellqtinterface-dev, libplasma-dev, plasma-wayland-protocols, libplasmaactivities-dev, libplasmaactivitiesstats-dev, libpolkit-agent-1-dev, kwin-dev, libdrm-dev, libwayland-dev, ninja-build, plasma-integration, plasma-desktop <!nocheck>, plasma-nm <!nocheck>, plasma-pa <!nocheck>, plasma-workspace <!nocheck>, plasma-workspace-dev, powerdevil <!nocheck>, python3, python3-pytest, qml-qt6, python3-numpy <!nocheck>, python3-pil <!nocheck>, qml6-module-qtmultimedia <!nocheck>, qml6-module-qttest <!nocheck>, qml6-module-qtquick <!nocheck>, qml6-module-qtquick-controls <!nocheck>, qml6-module-qtquick-effects <!nocheck>, qml6-module-qtquick-shapes <!nocheck>, qml6-module-qtquick-templates <!nocheck>, qml6-module-qtquick-virtualkeyboard <!nocheck>, qml6-module-qtquick-window <!nocheck>, qt6-base-dev, qt6-base-private-dev, qt6-declarative-dev, qt6-declarative-dev-tools, qt6-svg-dev, qt6-svg-plugins <!nocheck>
+Vcs-Git: https://github.com/Raye-Linux/theme.git
+Directory: pool/main/r/raye-theme
+Package-List:
+ grub-theme-raye deb x11 optional arch=all
+ plymouth-theme-raye deb x11 optional arch=all
+ raye-cursor-theme deb x11 optional arch=all
+ raye-hyprland deb x11 optional arch=any
+ raye-icon-theme deb x11 optional arch=all
+ raye-plasma-standard deb x11 optional arch=all
+ raye-polkit-agent deb x11 optional arch=any
+ raye-shell deb x11 optional arch=any
+ raye-sound-theme deb x11 optional arch=all
+ raye-style deb x11 optional arch=any
+ raye-theme deb x11 optional arch=all
+ sddm-theme-raye deb x11 optional arch=all
+Checksums-Sha256:
+ dac8d3eb2086cb8958b78ccfbef6954e6f19606fe1c5c99ffc47421625069cfe 2691 raye-theme_1.0.37.1.dsc
+ d98b6035128bfb71e547e87240b70428554625a8278013f7e0ed670a71288c99 10683996 raye-theme_1.0.37.1.tar.xz
+
+Package: raye-theme
+Format: 3.0 (native)
+Binary: raye-theme, raye-style, raye-icon-theme, raye-cursor-theme, raye-sound-theme, raye-shell, raye-hyprland, raye-plasma-standard, plymouth-theme-raye, grub-theme-raye, sddm-theme-raye, raye-polkit-agent
+Architecture: any all
+Version: 1.0.37
+Maintainer: techoraye <190692880+techoraye@users.noreply.github.com>
+Standards-Version: 4.7.0
+Build-Depends: debhelper-compat (= 13), bluedevil <!nocheck>, cmake, dbus-daemon <!nocheck>, git <!nocheck>, extra-cmake-modules, fonts-inter, gettext, hyprland <!nocheck>, grub-common, libkdecorations3-dev, libkf6colorscheme-dev, libkf6config-dev, libkf6coreaddons-dev, libkf6globalaccel-dev, libkf6guiaddons-dev, libkf6i18n-dev, libkf6iconthemes-dev, libkf6kcmutils-dev, libkf6kio-dev, libkf6package-dev, libkf6service-dev, libkf6style-dev, libkf6windowsystem-dev, locales <!nocheck>, libkirigami-dev, libkscreen-dev, liblayershellqtinterface-dev, libplasma-dev, plasma-wayland-protocols, libplasmaactivities-dev, libplasmaactivitiesstats-dev, libpolkit-agent-1-dev, kwin-dev, libdrm-dev, libwayland-dev, ninja-build, plasma-integration, plasma-desktop <!nocheck>, plasma-nm <!nocheck>, plasma-pa <!nocheck>, plasma-workspace <!nocheck>, plasma-workspace-dev, powerdevil <!nocheck>, python3, python3-pytest, qml-qt6, python3-numpy <!nocheck>, python3-pil <!nocheck>, qml6-module-qtmultimedia <!nocheck>, qml6-module-qttest <!nocheck>, qml6-module-qtquick <!nocheck>, qml6-module-qtquick-controls <!nocheck>, qml6-module-qtquick-effects <!nocheck>, qml6-module-qtquick-shapes <!nocheck>, qml6-module-qtquick-templates <!nocheck>, qml6-module-qtquick-virtualkeyboard <!nocheck>, qml6-module-qtquick-window <!nocheck>, qt6-base-dev, qt6-base-private-dev, qt6-declarative-dev, qt6-declarative-dev-tools, qt6-svg-dev, qt6-svg-plugins <!nocheck>
+Vcs-Git: https://github.com/Raye-Linux/theme.git
+Directory: pool/main/r/raye-theme
+Package-List:
+ grub-theme-raye deb x11 optional arch=all
+ plymouth-theme-raye deb x11 optional arch=all
+ raye-cursor-theme deb x11 optional arch=all
+ raye-hyprland deb x11 optional arch=any
+ raye-icon-theme deb x11 optional arch=all
+ raye-plasma-standard deb x11 optional arch=all
+ raye-polkit-agent deb x11 optional arch=any
+ raye-shell deb x11 optional arch=any
+ raye-sound-theme deb x11 optional arch=all
+ raye-style deb x11 optional arch=any
+ raye-theme deb x11 optional arch=all
+ sddm-theme-raye deb x11 optional arch=all
+Checksums-Sha256:
+ 8f3c69d60467784f81ebcca956898d98a540db687b6d6c735145567b706a1705 2683 raye-theme_1.0.37.dsc
+ 9b6e078a9c41f910df2f943a3e7056c93bf7418ffeab7b30ffacead5fb2e3ef9 10684656 raye-theme_1.0.37.tar.xz
+
+Package: raye-update
+Format: 3.0 (native)
+Binary: raye-update
+Architecture: any
+Version: 3.0.0~alpha4
+Maintainer: techoraye <190692880+techoraye@users.noreply.github.com>
+Standards-Version: 4.7.0
+Build-Depends: debhelper-compat (= 13), dh-python, python3, python3-pytest
+Vcs-Git: https://github.com/Raye-Linux/update.git
+Directory: pool/main/r/raye-update
+Package-List:
+ raye-update deb admin optional arch=any
+Checksums-Sha256:
+ ffe072b8e62517dc9d0f74fe350e2e59d596e5c7fb39fd6bcc720576dbc2fad4 675 raye-update_3.0.0~alpha4.dsc
+ ac313085658be99611345fb8155d25c7ac957073000a937ed78cfc04a5dc2520 196052 raye-update_3.0.0~alpha4.tar.xz
+
